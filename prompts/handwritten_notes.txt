@@ -1,0 +1,13 @@
+Create a {aspect} Instagram feed ad. {style_line}
+
+{product_images} show the exact product, the {product}. Use only the garment from them. It must match exactly: {details}. The front carries no logo, print or text beyond what the photos show.
+
+Photo: a natural on-model lifestyle photograph from just below the chin to mid-thigh, so no face is visible. {person}. The garment is worn {worn}. Plain wall behind, {wall}. Soft daylight, low contrast, 50 mm.
+
+Typography: three short handwritten notes in a casual white brush-marker script, set on the plain wall only, never over the garment or skin.
+1. "{line1}" at middle left, with a thin loose arrow to the sleeve.
+2. "{line2}" at upper right, with an arrow to {detail_target}.
+3. "{line3}" at lower right, with an arrow to the cuff.
+Each arrow is one thin line with an open two-stroke head.
+
+Keep the bottom-left corner as empty wall for a logo. Render the text exactly as written and spelled. Add no other text, logos or watermarks.

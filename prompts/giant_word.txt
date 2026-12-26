@@ -1,0 +1,10 @@
+Create a {aspect} Instagram feed ad. {style_line}
+
+{product_images} show the exact product, the {product}. Use only the garment from them. It must match exactly: {details}. The front carries no logo, print or text beyond what the photos show.
+
+Background: flat {background}, full bleed, no gradient, floor or vignette.
+Typography: one giant word, "{line1}", across the top in heavy grotesk capitals with tight spacing, {word_color}, spanning 94% of the width. Every letter stays readable.
+Product: a photoreal ghost-mannequin shot with full worn volume, no body or hanger, tilted 8 to 10 degrees clockwise. It overlaps the bottom fifth of the centre letters and casts a soft contact shadow on them.
+Light: soft top-left key, faint rim on the right edge. True fabric folds.
+
+Keep the bottom-left corner empty for a logo. Render the word exactly as written and spelled. Add no other text, logos or watermarks.

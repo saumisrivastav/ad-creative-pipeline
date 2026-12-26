@@ -1,0 +1,62 @@
+# One round of ads. Copy this folder, add product photos, then edit.
+brand: ../../brand/brand.yml
+aspect: "1:1"
+
+products:
+  oxford-blush:
+    name: Full Sleeve Oxford Polo in Blush
+    details: >
+      pastel blush-pink body that stays cool and never turns peach, crisp white collar,
+      silver metal zip placket from the collar to mid-chest, no buttons, full-length
+      sleeves with clean hemmed cuffs, straight hem, fine basket-weave oxford cotton
+    photos: [photos/blush-front.jpg, photos/blush-collar.jpg]
+
+creatives:
+  A-01:
+    template: still_life
+    product: oxford-blush
+    vars:
+      setting: a leather wing armchair in a dark wood-panelled library, one lit candle on the left
+      line1: NORTHLOOM
+      line2: FULL SLEEVE OXFORD POLO
+      line3: new in blush
+
+  A-02:                                  # copy and logo set in code
+    template: offer_stack
+    product: oxford-blush
+    vars: { band_color: "#2A1E14" }
+    type:
+      stacks:
+        - x: 0.06
+          y: 0.075
+          max_w: 0.8
+          items:
+            - { text: "TAKE 3.", font: sans-800, size: 0.105, color: "#F6EAD7", lh: 1.05 }
+            - { text: "PAY FOR 2.", font: sans-800, size: 0.105, color: "#E2B46A", lh: 1.05 }
+            - { text: "Buy 2, Get 1 Free on everything", font: sans-500, size: 0.026, color: "#D9CFC4", gap: 0.018 }
+    logo: { anchor: tr, style: mark, color: "#F6EAD7", mark_frac: 0.06, mx: 0.06, my: 0.065 }
+
+  A-03:
+    template: giant_word
+    product: oxford-blush
+    vars: { background: "black #000000", word_color: "pure white", line1: BRUNCHWEAR }
+    logo: { anchor: bl, style: mark, color: "#FFFFFF", mark_frac: 0.055, mx: 0.055, my: 0.05 }
+
+  A-04:
+    template: clean_photo
+    product: oxford-blush
+    vars:
+      scene: a man in his late twenties by the sea at golden hour, waist up, looking off camera, standing in the right half
+      empty_area: the left 45% of the frame
+    type:
+      scrim: [{ from: left, extent: 0.5, color: "#2A1E14", alpha: 0.5 }]
+      stacks:
+        - x: 0.065
+          y: 0.5
+          valign: middle
+          max_w: 0.42
+          items:
+            - { text: "Wear it to the beach.", font: sans-600, size: 0.05, color: "#F6EAD7", lh: 1.15 }
+            - { text: "Stay for the sunset.", font: sans-500, size: 0.032, color: "#F6EAD7", gap: 0.016 }
+            - { text: OXFORD, font: sans-600, size: 0.02, track: 0.22, color: "#E2B46A", gap: 0.03, lead_rule: { w: 0.036, h: 0.0025, gap: 0.013, color: "#E2B46A" } }
+    logo: { anchor: tl, style: row, color: auto, mark_frac: 0.045, mx: 0.065, my: 0.06 }

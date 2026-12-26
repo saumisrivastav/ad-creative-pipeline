@@ -1,0 +1,11 @@
+Create a {aspect} Instagram feed ad. {style_line}
+
+{product_images} show the exact product, the {product}. Use only the garments from them. They must match exactly: {details}.
+
+Layout: two zones with a hard horizontal edge between them.
+- Band: the top 38% is one flat solid colour, {band_color}, full width. Leave it empty.
+- Photo: below it, a front-on still life of three folded pieces in a neat stack, collars up and facing the camera, all folded to the same width.
+- The sleeve length has to read. Show a folded sleeve and its cuff on one side.
+- Light: soft low window light from the left, so the weave or knit reads. No props.
+
+Add no text, logos, watermarks or interface elements anywhere. Copy is set afterwards.

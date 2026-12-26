@@ -1,0 +1,16 @@
+Create a {aspect} Instagram feed ad. {style_line}
+
+{product_images} show the exact product, the {product}. Use only the garment from them, not the model or the place. It must match exactly: {details}. The front carries no logo, print or text beyond what the photos show.
+
+Scene: a real photograph, not CGI. A low-key still life, no people.
+- Setting: {setting}
+- Drape: the garment is laid casually but on purpose, with no hanger or mannequin. The collar lies open under the header. One sleeve hangs so its cuff is visible.
+- Light: a soft warm key from the upper left, balanced so the fabric keeps its true colour. The garment is the brightest thing in the frame, and the corners fall off.
+- Camera: straight on with a slight downward tilt, 35 to 50 mm. Garment sharp, background a little soft.
+
+Typography: three centred lines on the empty area in the top 20% of the frame.
+1. "{line1}" in classic Roman serif capitals, very widely spaced, cream.
+2. "{line2}" in small bold serif capitals, widely spaced, muted tone.
+3. "{line3}" in lowercase refined serif, widely spaced.
+
+Render the text exactly as written and spelled. Add no other text, logos, watermarks or interface elements.

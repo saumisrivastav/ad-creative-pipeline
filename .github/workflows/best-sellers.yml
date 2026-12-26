@@ -1,0 +1,61 @@
+# Refreshes the Best Sellers collection once a day.
+#
+# The collection's rule is custom.sales_rank between 1 and 24; this job writes
+# that rank from the last 90 days of units sold (scripts/rank-best-sellers.mjs).
+#
+# One-time setup (do not paste the credentials anywhere else):
+#   1. Shopify admin → Settings → Apps → App development → Build apps in Dev
+#      Dashboard → create an app. On its version, set the Admin API scopes
+#      read_reports, read_products and write_products, release the version,
+#      and install the app on the store. From the app's Settings, copy the
+#      Client ID and the Client secret. (Shopify stopped allowing new
+#      admin-created custom apps on 1 Jan 2026; an existing one's shpat_ token
+#      still works as SHOPIFY_ADMIN_TOKEN instead.)
+#   2. GitHub → this repo → Settings → Secrets and variables → Actions:
+#        secret   SHOPIFY_CLIENT_ID     = the Client ID
+#        secret   SHOPIFY_CLIENT_SECRET = the Client secret
+#        variable SHOPIFY_STORE         = your-store.myshopify.com
+#   3. Run it once by hand (Actions → Best sellers → Run workflow) with dry run
+#      on to see the ranking, then let the schedule take over.
+# Revoke by uninstalling the app in Shopify; the job then fails harmlessly and
+# the collection keeps its last ranking.
+name: Best sellers
+
+on:
+  schedule:
+    - cron: '47 20 * * *'   # 02:17 IST, after the day's orders have settled
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Print the ranking without writing it'
+        type: boolean
+        default: false
+
+concurrency:
+  group: best-sellers
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  rank:
+    # Skipped until the store is configured.
+    if: vars.SHOPIFY_STORE != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rank products by units sold
+        env:
+          SHOPIFY_STORE: ${{ vars.SHOPIFY_STORE || secrets.SHOPIFY_STORE }}
+          SHOPIFY_CLIENT_ID: ${{ secrets.SHOPIFY_CLIENT_ID }}
+          SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
+          SHOPIFY_ADMIN_TOKEN: ${{ secrets.SHOPIFY_ADMIN_TOKEN }}
+          WINDOW_DAYS: '90'
+          TOP_N: '24'
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: node scripts/rank-best-sellers.mjs

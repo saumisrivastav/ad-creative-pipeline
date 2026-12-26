@@ -1,0 +1,21 @@
+# Replace with your own brand. mark.png here is a placeholder.
+name: NORTHLOOM
+mark: mark.png                 # symbol only, transparent or dark on white
+logo_font: sans-600
+fonts:
+  sans-500: fonts/Inter-Medium.otf
+  sans-600: fonts/Inter-SemiBold.otf
+  sans-800: fonts/Inter-ExtraBold.otf
+
+copy_rules:
+  prices_allowed: false
+  allowed_offers:              # any line with free / off / pay for must contain one of these
+    - Buy 2, Get 1 Free
+    - Pay for 2
+  banned_words:
+    - limited time
+    - selling fast
+    - only a few left
+    - best seller
+    - lowest price
+    - guaranteed

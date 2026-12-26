@@ -1,0 +1,9 @@
+Create a {aspect} photograph for an ad. {style_line}
+
+{product_images} show the exact product, the {product}. Use only the garment from them. It must match exactly: {details}.
+
+Scene: {scene}
+Natural skin texture, real camera optics and correct hands if a person is shown. The person is new, not anyone from the reference pictures.
+Keep {empty_area} plain and uncluttered. Copy is set there afterwards.
+
+Add no text, logos, watermarks or interface elements anywhere, and none on the garment beyond what the photos show.

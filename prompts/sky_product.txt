@@ -1,0 +1,12 @@
+Create a {aspect} Instagram feed ad. {style_line}
+
+{product_images} show the exact product, the {product}. Use only the garment from them. It must match exactly: {details}. The front carries no logo, print or text beyond what the photos show.
+
+Background: a soft, slightly desaturated sky with no horizon. Clouds low in the corners, none directly behind the garment.
+Typography, centred:
+1. "{line1}" small, in a refined high-contrast serif, near the top edge.
+2. "{line2}" large below it, in elegant serif capitals, muted {word_color}, spanning about 78% of the width.
+Product: a photoreal ghost-mannequin shot, front-on and symmetric, floating below the words and never touching them. Hem and cuffs fully in frame.
+Light: soft frontal daylight, no hard cast shadow.
+
+Keep the bottom-right corner plain for a logo. Render the text exactly as written and spelled. Add no other text, logos or watermarks.
